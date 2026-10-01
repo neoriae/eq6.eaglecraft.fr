@@ -2,22 +2,22 @@
 ,"areas": {}
 ,"label": "Markers","markers": {"manehatten": {"markup": false,"x": 5438.00,"icon": "sign","y": 3.00,"dim": "16x16","z": -1244.00,"label": "Manehatten"}
 ,"base_des_wonderbolts": {"markup": false,"x": -805.00,"icon": "sign","y": 214.00,"dim": "16x16","z": -2509.00,"label": "Wonderbolts"}
+,"chateau_de_canterlot": {"markup": false,"x": 467.00,"icon": "sign","y": 108.00,"dim": "16x16","z": -1001.00,"label": "Canterlot Castle"}
 ,"rockfarm": {"markup": false,"x": -1262.00,"icon": "sign","y": 32.00,"dim": "16x16","z": 1956.00,"label": "Rock farm"}
-,"chateau_de_canterlot": {"markup": false,"x": 502.00,"icon": "sign","y": 108.00,"dim": "16x16","z": -660.00,"label": "Canterlot Castle"}
 ,"appleloosa": {"markup": false,"x": 561.00,"icon": "sign","y": 13.00,"dim": "16x16","z": 1593.00,"label": "Appleloosa"}
 ,"mairie_de_ponyville": {"markup": false,"x": 0.00,"icon": "sign","y": 9.00,"dim": "16x16","z": 0.00,"label": "Ponyville Town Hall"}
-,"grand_galloping_gala": {"markup": false,"x": 818.00,"icon": "sign","y": 65.00,"dim": "16x16","z": -813.00,"label": "Grand Galloping Gala"}
-,"dodge_junction": {"markup": false,"x": 1868.00,"icon": "sign","y": -5.00,"dim": "16x16","z": 1117.00,"label": "Dodge Junction"}
+,"grand_galloping_gala": {"markup": false,"x": 620.00,"icon": "sign","y": 65.00,"dim": "16x16","z": -685.00,"label": "Grand Galloping Gala"}
 ,"yakyakistan": {"markup": false,"x": -3707.00,"icon": "sign","y": 139.00,"dim": "16x16","z": -4587.00,"label": "Yakyakistan"}
+,"dodge_junction": {"markup": false,"x": 1868.00,"icon": "sign","y": -5.00,"dim": "16x16","z": 1117.00,"label": "Dodge Junction"}
 ,"chateau_de_twilight_sparkle": {"markup": false,"x": -232.00,"icon": "sign","y": 27.00,"dim": "16x16","z": -463.00,"label": "Castle of Friendship"}
 ,"sweet_apple_acre": {"markup": false,"x": -435.00,"icon": "sign","y": 61.00,"dim": "16x16","z": 165.00,"label": "Sweet Apple Acre"}
 ,"chateau_des_deux_soeurs": {"markup": false,"x": 919.00,"icon": "sign","y": 14.00,"dim": "16x16","z": 643.00,"label": "Castle of the Two Sisters"}
-,"chateau_du_crystal_empire": {"markup": false,"x": -998.00,"icon": "sign","y": 8.00,"dim": "16x16","z": -4260.00,"label": "Crystal Castle"}
 ,"village_de_starlight_glimmer": {"markup": false,"x": 2758.00,"icon": "sign","y": 95.00,"dim": "16x16","z": -2052.00,"label": "Our Town"}
+,"chateau_du_crystal_empire": {"markup": false,"x": -998.00,"icon": "sign","y": 8.00,"dim": "16x16","z": -4260.00,"label": "Crystal Castle"}
 ,"arbre_de_zecora": {"markup": false,"x": 27.00,"icon": "sign","y": 10.00,"dim": "16x16","z": 569.00,"label": "Zecora"}
 ,"cloudsdale": {"markup": false,"x": -396.00,"icon": "sign","y": 224.00,"dim": "16x16","z": -1482.00,"label": "Cloudsdale"}
 }
 ,"lines": {}
 ,"layerprio": 0}
 }
-,"timestamp": 1768490172363}
+,"timestamp": 1790870999498}
